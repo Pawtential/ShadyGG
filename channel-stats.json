@@ -2,21 +2,30 @@
   "channel": "Shady     GG",
   "handle": "@ShadyGG-13",
   "channelId": "UCIpxXMvgW4gvjGRoRCbjPbA",
-  "subscribers": 59,
-  "videos": 59,
-  "views": 20432,
+  "subscribers": 60,
+  "videos": 60,
+  "views": 20608,
   "hiddenSubscriberCount": false,
-  "updatedAt": "2026-11-28T07:55:37.316Z",
+  "updatedAt": "2026-11-28T20:11:15.271Z",
   "latestVideo": {
-    "id": "TR-iS4xWV4w",
-    "title": "why guys? #viralshort",
+    "id": "R_jYZoaC7Sk",
+    "title": "it's a bit laggy sorry guys...",
     "description": "",
-    "publishedAt": "2026-11-28T06:38:01Z",
-    "thumbnail": "https://i.ytimg.com/vi/TR-iS4xWV4w/maxresdefault.jpg",
-    "url": "https://www.youtube.com/watch?v=TR-iS4xWV4w",
-    "mission": 59
+    "publishedAt": "2026-11-28T16:56:52Z",
+    "thumbnail": "https://i.ytimg.com/vi/R_jYZoaC7Sk/maxresdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=R_jYZoaC7Sk",
+    "mission": 60
   },
   "videoList": [
+    {
+      "id": "R_jYZoaC7Sk",
+      "title": "it's a bit laggy sorry guys...",
+      "description": "",
+      "publishedAt": "2026-11-28T16:56:52Z",
+      "thumbnail": "https://i.ytimg.com/vi/R_jYZoaC7Sk/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=R_jYZoaC7Sk",
+      "mission": 60
+    },
     {
       "id": "TR-iS4xWV4w",
       "title": "why guys? #viralshort",
