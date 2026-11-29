@@ -3,20 +3,65 @@
   "handle": "@ShadyGG-13",
   "channelId": "UCIpxXMvgW4gvjGRoRCbjPbA",
   "subscribers": 60,
-  "videos": 60,
-  "views": 20608,
+  "videos": 63,
+  "views": 20682,
   "hiddenSubscriberCount": false,
-  "updatedAt": "2026-11-28T20:11:15.271Z",
+  "updatedAt": "2026-11-29T07:34:44.973Z",
   "latestVideo": {
-    "id": "R_jYZoaC7Sk",
-    "title": "it's a bit laggy sorry guys...",
+    "id": "yoxsSaN5Mrk",
+    "title": "I beat it!",
     "description": "",
-    "publishedAt": "2026-11-28T16:56:52Z",
-    "thumbnail": "https://i.ytimg.com/vi/R_jYZoaC7Sk/maxresdefault.jpg",
-    "url": "https://www.youtube.com/watch?v=R_jYZoaC7Sk",
-    "mission": 60
+    "publishedAt": "2026-11-29T04:10:25Z",
+    "thumbnail": "https://i.ytimg.com/vi/yoxsSaN5Mrk/maxresdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=yoxsSaN5Mrk",
+    "mission": 65
   },
   "videoList": [
+    {
+      "id": "yoxsSaN5Mrk",
+      "title": "I beat it!",
+      "description": "",
+      "publishedAt": "2026-11-29T04:10:25Z",
+      "thumbnail": "https://i.ytimg.com/vi/yoxsSaN5Mrk/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=yoxsSaN5Mrk",
+      "mission": 65
+    },
+    {
+      "id": "rBN2qJDqxdQ",
+      "title": "i did it #foltynfamily",
+      "description": "",
+      "publishedAt": "2026-11-29T04:04:11Z",
+      "thumbnail": "https://i.ytimg.com/vi/rBN2qJDqxdQ/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=rBN2qJDqxdQ",
+      "mission": 64
+    },
+    {
+      "id": "dVaaks3ula4",
+      "title": "gimmie yo phone down in the comments",
+      "description": "",
+      "publishedAt": "2026-11-28T21:32:32Z",
+      "thumbnail": "https://i.ytimg.com/vi/dVaaks3ula4/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=dVaaks3ula4",
+      "mission": 63
+    },
+    {
+      "id": "H2bjWksVjxA",
+      "title": "hmm... #viral like my short",
+      "description": "",
+      "publishedAt": "2026-11-28T20:56:28Z",
+      "thumbnail": "https://i.ytimg.com/vi/H2bjWksVjxA/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=H2bjWksVjxA",
+      "mission": 62
+    },
+    {
+      "id": "Qk8LO4AgHP8",
+      "title": "shoutout to you bidleader(I meant to type bidleader)",
+      "description": "",
+      "publishedAt": "2026-11-28T20:33:04Z",
+      "thumbnail": "https://i.ytimg.com/vi/Qk8LO4AgHP8/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=Qk8LO4AgHP8",
+      "mission": 61
+    },
     {
       "id": "R_jYZoaC7Sk",
       "title": "it's a bit laggy sorry guys...",
