@@ -2,21 +2,57 @@
   "channel": "Shady     GG",
   "handle": "@ShadyGG-13",
   "channelId": "UCIpxXMvgW4gvjGRoRCbjPbA",
-  "subscribers": 63,
-  "videos": 77,
-  "views": 22341,
+  "subscribers": 73,
+  "videos": 81,
+  "views": 22865,
   "hiddenSubscriberCount": false,
-  "updatedAt": "2026-12-02T02:46:37.093Z",
+  "updatedAt": "2026-12-03T07:34:28.320Z",
   "latestVideo": {
-    "id": "J-v8zgINkfs",
-    "title": "can you do it?",
+    "id": "2as0EOM-ij4",
+    "title": "Fair 1v1 and I won! Lets go guys!",
     "description": "",
-    "publishedAt": "2026-12-01T21:54:12Z",
-    "thumbnail": "https://i.ytimg.com/vi/J-v8zgINkfs/maxresdefault.jpg",
-    "url": "https://www.youtube.com/watch?v=J-v8zgINkfs",
-    "mission": 77
+    "publishedAt": "2026-12-02T17:19:51Z",
+    "thumbnail": "https://i.ytimg.com/vi/2as0EOM-ij4/maxresdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=2as0EOM-ij4",
+    "mission": 81
   },
   "videoList": [
+    {
+      "id": "2as0EOM-ij4",
+      "title": "Fair 1v1 and I won! Lets go guys!",
+      "description": "",
+      "publishedAt": "2026-12-02T17:19:51Z",
+      "thumbnail": "https://i.ytimg.com/vi/2as0EOM-ij4/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=2as0EOM-ij4",
+      "mission": 81
+    },
+    {
+      "id": "N4yBbxXfYtc",
+      "title": "try it?",
+      "description": "",
+      "publishedAt": "2026-12-02T16:23:20Z",
+      "thumbnail": "https://i.ytimg.com/vi/N4yBbxXfYtc/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=N4yBbxXfYtc",
+      "mission": 80
+    },
+    {
+      "id": "wQuFaZtlxV4",
+      "title": "guys :(",
+      "description": "",
+      "publishedAt": "2026-12-02T04:56:04Z",
+      "thumbnail": "https://i.ytimg.com/vi/wQuFaZtlxV4/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=wQuFaZtlxV4",
+      "mission": 79
+    },
+    {
+      "id": "urf7bgmgJS0",
+      "title": "subscribe bro!",
+      "description": "",
+      "publishedAt": "2026-12-02T04:48:22Z",
+      "thumbnail": "https://i.ytimg.com/vi/urf7bgmgJS0/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=urf7bgmgJS0",
+      "mission": 78
+    },
     {
       "id": "J-v8zgINkfs",
       "title": "can you do it?",
