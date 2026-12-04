@@ -2,21 +2,30 @@
   "channel": "Shady     GG",
   "handle": "@ShadyGG-13",
   "channelId": "UCIpxXMvgW4gvjGRoRCbjPbA",
-  "subscribers": 73,
-  "videos": 81,
-  "views": 22865,
+  "subscribers": 75,
+  "videos": 82,
+  "views": 23757,
   "hiddenSubscriberCount": false,
-  "updatedAt": "2026-12-03T07:34:28.320Z",
+  "updatedAt": "2026-12-04T07:58:45.348Z",
   "latestVideo": {
-    "id": "2as0EOM-ij4",
-    "title": "Fair 1v1 and I won! Lets go guys!",
+    "id": "F8P7yBilYM0",
+    "title": "run from your demons....",
     "description": "",
-    "publishedAt": "2026-12-02T17:19:51Z",
-    "thumbnail": "https://i.ytimg.com/vi/2as0EOM-ij4/maxresdefault.jpg",
-    "url": "https://www.youtube.com/watch?v=2as0EOM-ij4",
-    "mission": 81
+    "publishedAt": "2026-12-03T16:48:32Z",
+    "thumbnail": "https://i.ytimg.com/vi/F8P7yBilYM0/maxresdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=F8P7yBilYM0",
+    "mission": 82
   },
   "videoList": [
+    {
+      "id": "F8P7yBilYM0",
+      "title": "run from your demons....",
+      "description": "",
+      "publishedAt": "2026-12-03T16:48:32Z",
+      "thumbnail": "https://i.ytimg.com/vi/F8P7yBilYM0/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=F8P7yBilYM0",
+      "mission": 82
+    },
     {
       "id": "2as0EOM-ij4",
       "title": "Fair 1v1 and I won! Lets go guys!",
