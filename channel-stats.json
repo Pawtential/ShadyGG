@@ -2,21 +2,30 @@
   "channel": "Shady     GG",
   "handle": "@ShadyGG-13",
   "channelId": "UCIpxXMvgW4gvjGRoRCbjPbA",
-  "subscribers": 78,
-  "videos": 83,
-  "views": 22763,
+  "subscribers": 79,
+  "videos": 84,
+  "views": 23826,
   "hiddenSubscriberCount": false,
-  "updatedAt": "2026-12-13T04:33:12.882Z",
+  "updatedAt": "2026-12-13T21:46:31.755Z",
   "latestVideo": {
-    "id": "TZQZYHtyOdM",
-    "title": "I tried my best yall!",
+    "id": "oTq6gvSIrpg",
+    "title": "hmm... #viralshort",
     "description": "",
-    "publishedAt": "2026-12-10T05:32:12Z",
-    "thumbnail": "https://i.ytimg.com/vi/TZQZYHtyOdM/maxresdefault.jpg",
-    "url": "https://www.youtube.com/watch?v=TZQZYHtyOdM",
-    "mission": 83
+    "publishedAt": "2026-12-13T04:59:08Z",
+    "thumbnail": "https://i.ytimg.com/vi/oTq6gvSIrpg/maxresdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=oTq6gvSIrpg",
+    "mission": 84
   },
   "videoList": [
+    {
+      "id": "oTq6gvSIrpg",
+      "title": "hmm... #viralshort",
+      "description": "",
+      "publishedAt": "2026-12-13T04:59:08Z",
+      "thumbnail": "https://i.ytimg.com/vi/oTq6gvSIrpg/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=oTq6gvSIrpg",
+      "mission": 84
+    },
     {
       "id": "TZQZYHtyOdM",
       "title": "I tried my best yall!",
