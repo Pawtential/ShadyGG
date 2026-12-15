@@ -3,20 +3,47 @@
   "handle": "@ShadyGG-13",
   "channelId": "UCIpxXMvgW4gvjGRoRCbjPbA",
   "subscribers": 80,
-  "videos": 84,
-  "views": 23802,
+  "videos": 87,
+  "views": 24014,
   "hiddenSubscriberCount": false,
-  "updatedAt": "2026-12-14T14:18:19.295Z",
+  "updatedAt": "2026-12-15T13:59:51.476Z",
   "latestVideo": {
-    "id": "oTq6gvSIrpg",
-    "title": "hmm... #viralshort",
+    "id": "d_cjFgxLK9s",
+    "title": "mi triedo",
     "description": "",
-    "publishedAt": "2026-12-13T04:59:08Z",
-    "thumbnail": "https://i.ytimg.com/vi/oTq6gvSIrpg/maxresdefault.jpg",
-    "url": "https://www.youtube.com/watch?v=oTq6gvSIrpg",
-    "mission": 84
+    "publishedAt": "2026-12-15T05:36:49Z",
+    "thumbnail": "https://i.ytimg.com/vi/d_cjFgxLK9s/maxresdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=d_cjFgxLK9s",
+    "mission": 87
   },
   "videoList": [
+    {
+      "id": "d_cjFgxLK9s",
+      "title": "mi triedo",
+      "description": "",
+      "publishedAt": "2026-12-15T05:36:49Z",
+      "thumbnail": "https://i.ytimg.com/vi/d_cjFgxLK9s/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=d_cjFgxLK9s",
+      "mission": 87
+    },
+    {
+      "id": "mE2ASyVKAEA",
+      "title": "#fyp #viralshort good luck!",
+      "description": "",
+      "publishedAt": "2026-12-15T04:58:31Z",
+      "thumbnail": "https://i.ytimg.com/vi/mE2ASyVKAEA/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=mE2ASyVKAEA",
+      "mission": 86
+    },
+    {
+      "id": "Xo0HkMQ0ikI",
+      "title": "#fyp #viral  remix this and comment if you got quicker! (best me!)",
+      "description": "",
+      "publishedAt": "2026-12-15T03:48:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/Xo0HkMQ0ikI/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=Xo0HkMQ0ikI",
+      "mission": 85
+    },
     {
       "id": "oTq6gvSIrpg",
       "title": "hmm... #viralshort",
