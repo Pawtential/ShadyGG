@@ -2,21 +2,30 @@
   "channel": "Shady     GG",
   "handle": "@ShadyGG-13",
   "channelId": "UCIpxXMvgW4gvjGRoRCbjPbA",
-  "subscribers": 80,
-  "videos": 87,
-  "views": 25345,
+  "subscribers": 79,
+  "videos": 88,
+  "views": 25354,
   "hiddenSubscriberCount": false,
-  "updatedAt": "2026-12-16T21:08:31.605Z",
+  "updatedAt": "2026-12-17T05:59:03.724Z",
   "latestVideo": {
-    "id": "d_cjFgxLK9s",
-    "title": "mi triedo",
+    "id": "YLxDiRvwFBk",
+    "title": "my best so far!   #fyp   #viral",
     "description": "",
-    "publishedAt": "2026-12-15T05:36:49Z",
-    "thumbnail": "https://i.ytimg.com/vi/d_cjFgxLK9s/maxresdefault.jpg",
-    "url": "https://www.youtube.com/watch?v=d_cjFgxLK9s",
-    "mission": 87
+    "publishedAt": "2026-12-17T05:10:14Z",
+    "thumbnail": "https://i.ytimg.com/vi/YLxDiRvwFBk/maxresdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=YLxDiRvwFBk",
+    "mission": 88
   },
   "videoList": [
+    {
+      "id": "YLxDiRvwFBk",
+      "title": "my best so far!   #fyp   #viral",
+      "description": "",
+      "publishedAt": "2026-12-17T05:10:14Z",
+      "thumbnail": "https://i.ytimg.com/vi/YLxDiRvwFBk/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=YLxDiRvwFBk",
+      "mission": 88
+    },
     {
       "id": "d_cjFgxLK9s",
       "title": "mi triedo",
