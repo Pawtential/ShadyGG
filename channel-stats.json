@@ -2,21 +2,39 @@
   "channel": "Shady     GG",
   "handle": "@ShadyGG-13",
   "channelId": "UCIpxXMvgW4gvjGRoRCbjPbA",
-  "subscribers": 80,
-  "videos": 88,
+  "subscribers": 82,
+  "videos": 90,
   "views": 25505,
   "hiddenSubscriberCount": false,
-  "updatedAt": "2026-12-19T21:25:03.438Z",
+  "updatedAt": "2026-12-20T05:09:59.849Z",
   "latestVideo": {
-    "id": "YLxDiRvwFBk",
-    "title": "my best so far!   #fyp   #viral",
+    "id": "y0A_M-BI4-k",
+    "title": "this is so not true! #fyp #subribeplease",
     "description": "",
-    "publishedAt": "2026-12-17T05:10:14Z",
-    "thumbnail": "https://i.ytimg.com/vi/YLxDiRvwFBk/maxresdefault.jpg",
-    "url": "https://www.youtube.com/watch?v=YLxDiRvwFBk",
-    "mission": 88
+    "publishedAt": "2026-12-20T04:29:45Z",
+    "thumbnail": "https://i.ytimg.com/vi/y0A_M-BI4-k/maxresdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=y0A_M-BI4-k",
+    "mission": 90
   },
   "videoList": [
+    {
+      "id": "y0A_M-BI4-k",
+      "title": "this is so not true! #fyp #subribeplease",
+      "description": "",
+      "publishedAt": "2026-12-20T04:29:45Z",
+      "thumbnail": "https://i.ytimg.com/vi/y0A_M-BI4-k/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=y0A_M-BI4-k",
+      "mission": 90
+    },
+    {
+      "id": "cWE999fnzEw",
+      "title": "Please join? #fyp #viralshort",
+      "description": "",
+      "publishedAt": "2026-12-20T00:34:08Z",
+      "thumbnail": "https://i.ytimg.com/vi/cWE999fnzEw/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=cWE999fnzEw",
+      "mission": 89
+    },
     {
       "id": "YLxDiRvwFBk",
       "title": "my best so far!   #fyp   #viral",
