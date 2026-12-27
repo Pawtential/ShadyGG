@@ -3,20 +3,29 @@
   "handle": "@ShadyGG-13",
   "channelId": "UCIpxXMvgW4gvjGRoRCbjPbA",
   "subscribers": 96,
-  "videos": 92,
-  "views": 27987,
+  "videos": 93,
+  "views": 28121,
   "hiddenSubscriberCount": false,
-  "updatedAt": "2026-12-27T13:27:38.383Z",
+  "updatedAt": "2026-12-27T22:21:55.758Z",
   "latestVideo": {
-    "id": "J5fgB1i9smw",
-    "title": "took 9284782928474 tries...",
+    "id": "tPlwzy9vZOg",
+    "title": "are you guys excited!!!! #fyp  #viralshort",
     "description": "",
-    "publishedAt": "2026-12-26T04:24:04Z",
-    "thumbnail": "https://i.ytimg.com/vi/J5fgB1i9smw/maxresdefault.jpg",
-    "url": "https://www.youtube.com/watch?v=J5fgB1i9smw",
-    "mission": 92
+    "publishedAt": "2026-12-27T16:53:58Z",
+    "thumbnail": "https://i.ytimg.com/vi/tPlwzy9vZOg/maxresdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=tPlwzy9vZOg",
+    "mission": 93
   },
   "videoList": [
+    {
+      "id": "tPlwzy9vZOg",
+      "title": "are you guys excited!!!! #fyp  #viralshort",
+      "description": "",
+      "publishedAt": "2026-12-27T16:53:58Z",
+      "thumbnail": "https://i.ytimg.com/vi/tPlwzy9vZOg/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=tPlwzy9vZOg",
+      "mission": 93
+    },
     {
       "id": "J5fgB1i9smw",
       "title": "took 9284782928474 tries...",
